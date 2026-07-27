@@ -1,4 +1,4 @@
-/* 1v4n0 Giscus 浅色主题 — 毛玻璃卡片风（v2） */
+/* 1v4n0 Giscus 浅色主题 — 毛玻璃卡片风（v3） */
 main {
   --color-prettylights-syntax-comment: #6e7781;
   --color-prettylights-syntax-constant: #0550ae;
@@ -32,37 +32,37 @@ main {
   --color-prettylights-syntax-constant-other-reference-link: #0a3069;
 
   --color-btn-text: #2d1b4e;
-  --color-btn-bg: rgba(255, 255, 255, 0.6);
+  --color-btn-bg: rgba(255, 255, 255, 0.65);
   --color-btn-border: rgba(124, 92, 191, 0.2);
   --color-btn-shadow: 0 1px 0 rgba(124, 92, 191, 0.04);
   --color-btn-inset-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
-  --color-btn-hover-bg: rgba(255, 255, 255, 0.85);
+  --color-btn-hover-bg: rgba(255, 255, 255, 0.9);
   --color-btn-hover-border: rgba(124, 92, 191, 0.35);
   --color-btn-active-bg: rgba(240, 230, 255, 0.9);
   --color-btn-active-border: rgba(124, 92, 191, 0.4);
   --color-btn-selected-bg: rgba(240, 230, 255, 0.8);
   --color-btn-primary-text: #ffffff;
-  --color-btn-primary-bg: #7c5cbf;
-  --color-btn-primary-border: rgba(124, 92, 191, 0.5);
-  --color-btn-primary-shadow: 0 4px 14px rgba(124, 92, 191, 0.3);
-  --color-btn-primary-inset-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
-  --color-btn-primary-hover-bg: #6b4fa0;
-  --color-btn-primary-hover-border: rgba(124, 92, 191, 0.6);
-  --color-btn-primary-selected-bg: #62468f;
-  --color-btn-primary-selected-shadow: inset 0 1px 0 rgba(45, 27, 78, 0.2);
-  --color-btn-primary-disabled-text: rgba(255, 255, 255, 0.8);
-  --color-btn-primary-disabled-bg: #b9a5dd;
-  --color-btn-primary-disabled-border: rgba(124, 92, 191, 0.3);
+  --color-btn-primary-bg: linear-gradient(135deg, #7c5cbf, #62468f);
+  --color-btn-primary-border: transparent;
+  --color-btn-primary-shadow: 0 4px 16px rgba(124, 92, 191, 0.3);
+  --color-btn-primary-inset-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  --color-btn-primary-hover-bg: linear-gradient(135deg, #8b6bcc, #6d51a0);
+  --color-btn-primary-hover-border: transparent;
+  --color-btn-primary-selected-bg: linear-gradient(135deg, #6b4fa0, #563d7c);
+  --color-btn-primary-selected-shadow: 0 2px 8px rgba(124, 92, 191, 0.25);
+  --color-btn-primary-disabled-text: rgba(255, 255, 255, 0.7);
+  --color-btn-primary-disabled-bg: rgba(124, 92, 191, 0.4);
+  --color-btn-primary-disabled-border: transparent;
 
   --color-action-list-item-default-hover-bg: rgba(124, 92, 191, 0.08);
-  --color-segmented-control-bg: rgba(124, 92, 191, 0.1);
-  --color-segmented-control-button-bg: rgba(255, 255, 255, 0.8);
+  --color-segmented-control-bg: rgba(124, 92, 191, 0.08);
+  --color-segmented-control-button-bg: rgba(255, 255, 255, 0.75);
   --color-segmented-control-button-selected-border: #a78bda;
   --color-fg-default: #2d1b4e;
   --color-fg-muted: #5a4680;
   --color-fg-subtle: #8b7ba8;
   --color-canvas-default: transparent;
-  --color-canvas-overlay: rgba(244, 236, 255, 0.95);
+  --color-canvas-overlay: rgba(248, 240, 255, 0.95);
   --color-canvas-inset: transparent;
   --color-canvas-subtle: transparent;
   --color-border-default: rgba(124, 92, 191, 0.18);
@@ -81,13 +81,12 @@ main {
   --color-danger-subtle: #ffebe9;
   --color-primer-shadow-inset: inset 0 1px 0 rgba(124, 92, 191, 0.1);
   --color-scale-gray-1: rgba(124, 92, 191, 0.1);
-  --color-scale-blue-1: rgba(124, 92, 191, 0.2);
+  --color-scale-blue-1: rgba(124, 92, 191, 0.18);
   --color-social-reaction-bg-hover: var(--color-scale-gray-1);
   --color-social-reaction-bg-reacted-hover: var(--color-scale-blue-1);
 
-  /* 字体优化 */
-  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
-  --font-mono: 'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif;
+  --font-mono: 'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, 'Cascadia Code', monospace;
 }
 
 main {
@@ -98,7 +97,6 @@ main {
   -webkit-font-smoothing: antialiased !important;
   -moz-osx-font-smoothing: grayscale !important;
 }
-
 main code, main pre, main .markdown-body code, main .markdown-body pre {
   font-family: var(--font-mono) !important;
 }
@@ -110,22 +108,172 @@ main .gsc-loading-image {
   background-image: url(https://github.githubassets.com/images/mona-loading-default.gif);
 }
 
-/* ===== 评论卡片：毛玻璃独立卡片（与游客区质感一致） */
+/* ===== 整体评论区容器 ===== */
+main .gsc-comments {
+  padding: 8px 4px !important;
+}
+
+/* ===== 评论区头部（评论数 + 排序） ===== */
+main .gsc-header {
+  padding-bottom: 20px !important;
+  margin-bottom: 28px !important;
+  border-bottom: 1px solid rgba(124, 92, 191, 0.12) !important;
+}
+main .gsc-header .gsc-header-title {
+  font-size: 1.15rem !important;
+  font-weight: 700 !important;
+  color: #2d1b4e !important;
+  letter-spacing: 0.02em !important;
+}
+main .gsc-header .gsc-header-count {
+  color: #7c5cbf !important;
+  font-weight: 700 !important;
+  margin-right: 4px !important;
+}
+
+/* ===== 输入框容器 ===== */
+main .gsc-comment-box {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  margin-bottom: 32px !important;
+  padding: 0 !important;
+}
+
+/* ===== 输入框主区域（带头像的布局） ===== */
+main .gsc-comment-box-main {
+  display: flex !important;
+  gap: 16px !important;
+  align-items: flex-start !important;
+}
+
+/* ===== 输入框头像 ===== */
+main .gsc-comment-box-avatar {
+  flex-shrink: 0 !important;
+  width: 48px !important;
+  height: 48px !important;
+}
+main .gsc-comment-box-avatar .Avatar,
+main .gsc-comment-box-avatar img {
+  width: 48px !important;
+  height: 48px !important;
+  border-radius: 50% !important;
+  box-shadow: 0 0 0 2px rgba(124, 92, 191, 0.18), 0 2px 8px rgba(124, 92, 191, 0.12) !important;
+}
+
+/* ===== 输入框文本区 ===== */
+main .gsc-comment-box-textarea-wrapper {
+  flex: 1 !important;
+}
+main .gsc-comment-box-textarea {
+  background: rgba(255, 255, 255, 0.55) !important;
+  backdrop-filter: blur(20px) saturate(1.5);
+  -webkit-backdrop-filter: blur(20px) saturate(1.5);
+  border: 1px solid rgba(124, 92, 191, 0.2) !important;
+  border-radius: 16px !important;
+  color: #2d1b4e !important;
+  padding: 14px 18px !important;
+  font-size: 0.93rem !important;
+  font-family: var(--font-body) !important;
+  line-height: 1.7 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 2px 12px rgba(124, 92, 191, 0.06) !important;
+  transition: all 0.3s ease !important;
+  resize: none !important;
+  min-height: 64px !important;
+}
+main .gsc-comment-box-textarea:focus {
+  border-color: rgba(124, 92, 191, 0.45) !important;
+  box-shadow: 0 0 0 4px rgba(124, 92, 191, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
+  background: rgba(255, 255, 255, 0.7) !important;
+}
+main .gsc-comment-box-textarea::placeholder {
+  color: #8b7ba8 !important;
+}
+
+/* ===== 输入框底部工具栏 ===== */
+main .gsc-comment-box-bottom {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  margin-top: 12px !important;
+  padding: 0 !important;
+}
+main .gsc-comment-box-md-toolbar {
+  color: #8b7ba8 !important;
+  font-size: 0.82rem !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+}
+main .gsc-comment-box-md-toolbar svg {
+  opacity: 0.7 !important;
+}
+
+/* ===== 输入框按钮组 ===== */
+main .gsc-comment-box-buttons {
+  display: flex !important;
+  gap: 10px !important;
+}
+
+/* ===== 主按钮 ===== */
+main .btn-primary {
+  background: linear-gradient(135deg, #7c5cbf, #62468f) !important;
+  border: none !important;
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  font-family: var(--font-body) !important;
+  font-size: 0.88rem !important;
+  padding: 8px 22px !important;
+  box-shadow: 0 4px 16px rgba(124, 92, 191, 0.25) !important;
+  transition: all 0.25s ease !important;
+  letter-spacing: 0.02em !important;
+  color: #fff !important;
+}
+main .btn-primary:hover {
+  transform: translateY(-1.5px) !important;
+  box-shadow: 0 6px 22px rgba(124, 92, 191, 0.35) !important;
+  filter: brightness(1.08) !important;
+}
+main .btn-primary:active {
+  transform: translateY(0) !important;
+}
+
+/* ===== 次按钮 ===== */
+main .btn {
+  border-radius: 12px !important;
+  font-weight: 500 !important;
+  font-family: var(--font-body) !important;
+  font-size: 0.88rem !important;
+  padding: 8px 18px !important;
+  transition: all 0.25s ease !important;
+  border: 1px solid rgba(124, 92, 191, 0.2) !important;
+  background: rgba(255, 255, 255, 0.65) !important;
+  color: #2d1b4e !important;
+}
+main .btn:hover {
+  border-color: rgba(124, 92, 191, 0.35) !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  transform: translateY(-1px) !important;
+}
+
+/* ===== 单条评论 ===== */
 main .gsc-comment {
   background: rgba(255, 255, 255, 0.55) !important;
-  backdrop-filter: blur(16px) saturate(1.4);
-  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  backdrop-filter: blur(20px) saturate(1.4);
+  -webkit-backdrop-filter: blur(20px) saturate(1.4);
   border: 1px solid rgba(124, 92, 191, 0.15) !important;
-  border-radius: 14px !important;
-  padding: 18px 22px !important;
-  margin-bottom: 14px !important;
-  box-shadow: 0 4px 20px rgba(124, 92, 191, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
-  transition: all 0.25s ease !important;
+  border-radius: 18px !important;
+  padding: 20px 24px !important;
+  margin-bottom: 16px !important;
+  box-shadow: 0 4px 24px rgba(124, 92, 191, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
+  transition: all 0.3s ease !important;
+  position: relative !important;
 }
 main .gsc-comment:hover {
   border-color: rgba(124, 92, 191, 0.28) !important;
-  box-shadow: 0 6px 28px rgba(124, 92, 191, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.5) !important;
-  transform: translateY(-1px) !important;
+  box-shadow: 0 8px 36px rgba(124, 92, 191, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.5) !important;
+  transform: translateY(-2px) !important;
 }
 main .gsc-comment > div {
   background: transparent !important;
@@ -133,170 +281,190 @@ main .gsc-comment > div {
   box-shadow: none !important;
   border-radius: 0 !important;
 }
-
-/* 评论区头部 */
-main .gsc-header {
-  padding-bottom: 18px !important;
-  border-bottom: 1px solid rgba(124, 92, 191, 0.12) !important;
-  margin-bottom: 24px !important;
-}
-main .gsc-header .gsc-header-title {
-  font-size: 1.1rem !important;
-  font-weight: 600 !important;
-  color: #2d1b4e !important;
-  letter-spacing: 0.02em !important;
-}
-
-/* 输入框容器 */
-main .gsc-comment-box {
-  background: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
-  border-radius: 14px !important;
-  margin-bottom: 28px !important;
-}
-
-/* 输入框文本区（与游客区 textarea 一致） */
-main .gsc-comment-box-textarea {
-  background: rgba(255, 255, 255, 0.5) !important;
-  backdrop-filter: blur(16px) saturate(1.4);
-  -webkit-backdrop-filter: blur(16px) saturate(1.4);
-  border: 1px solid rgba(124, 92, 191, 0.2) !important;
-  border-radius: 14px !important;
-  color: #2d1b4e !important;
+main .gsc-comment.gsc-reply {
+  margin-left: 24px !important;
+  margin-bottom: 10px !important;
   padding: 14px 18px !important;
-  font-size: 0.92rem !important;
-  font-family: var(--font-body) !important;
-  line-height: 1.7 !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
-  transition: all 0.25s ease !important;
-}
-main .gsc-comment-box-textarea:focus {
-  border-color: rgba(124, 92, 191, 0.45) !important;
-  box-shadow: 0 0 0 3px rgba(124, 92, 191, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
-}
-main .gsc-comment-box-textarea::placeholder {
-  color: #8b7ba8 !important;
+  border-radius: 14px !important;
+  background: rgba(250, 245, 255, 0.5) !important;
 }
 
-/* 输入框底部工具栏 */
-main .gsc-comment-box-bottom {
-  margin-top: 10px !important;
-  padding: 0 !important;
+/* ===== 评论头部 ===== */
+main .gsc-comment-header {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin-bottom: 12px !important;
 }
 
-/* 主按钮 */
-main .btn-primary {
-  background: linear-gradient(135deg, #7c5cbf, #62468f) !important;
-  border: none !important;
-  border-radius: 10px !important;
-  font-weight: 600 !important;
-  font-family: var(--font-body) !important;
-  padding: 8px 20px !important;
-  box-shadow: 0 4px 14px rgba(124, 92, 191, 0.25) !important;
-  transition: all 0.25s ease !important;
-  letter-spacing: 0.02em !important;
+/* ===== 评论头像 ===== */
+main .gsc-comment-avatar {
+  flex-shrink: 0 !important;
 }
-main .btn-primary:hover {
-  transform: translateY(-1px) !important;
-  box-shadow: 0 6px 20px rgba(124, 92, 191, 0.35) !important;
-  filter: brightness(1.08) !important;
-}
-
-/* 次按钮 */
-main .btn {
-  border-radius: 10px !important;
-  font-weight: 500 !important;
-  font-family: var(--font-body) !important;
-  transition: all 0.25s ease !important;
-}
-
-/* 头像圆形 + 微发光 */
 main .Avatar,
 main img.avatar,
 main .avatar-user {
   border-radius: 50% !important;
-  box-shadow: 0 0 0 2px rgba(124, 92, 191, 0.2) !important;
+  box-shadow: 0 0 0 2px rgba(124, 92, 191, 0.15), 0 2px 6px rgba(124, 92, 191, 0.1) !important;
+  transition: all 0.3s ease !important;
+}
+main .gsc-comment:hover .Avatar,
+main .gsc-comment:hover img.avatar {
+  box-shadow: 0 0 0 2px rgba(124, 92, 191, 0.28), 0 3px 10px rgba(124, 92, 191, 0.15) !important;
 }
 
-/* 去除不需要的边框线 */
-main hr,
-main .gsc-reactions-button,
-main .gsc-comments > .gsc-header {
-  border-color: transparent !important;
-}
-
-/* 链接颜色 */
-main a {
-  color: #7c5cbf !important;
-  transition: color 0.2s ease !important;
-}
-main a:hover {
-  color: #62468f !important;
-}
-
-/* 评论作者名字 */
+/* ===== 评论作者名 ===== */
 main .gsc-comment-author {
   font-weight: 600 !important;
   color: #7c5cbf !important;
   font-size: 0.95rem !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease !important;
+}
+main .gsc-comment-author:hover {
+  color: #62468f !important;
+  text-decoration: underline !important;
 }
 
-/* 时间戳 */
+/* ===== "commented" 文字 ===== */
+main .gsc-comment-header .gsc-comment-header-text span:nth-child(2) {
+  color: #8b7ba8 !important;
+  font-size: 0.88rem !important;
+}
+
+/* ===== 时间戳 ===== */
 main .gsc-comment-timestamp {
   color: #8b7ba8 !important;
   font-size: 0.82rem !important;
+  margin-left: auto !important;
 }
 
-/* 回复框 */
-main .gsc-reply-box {
-  background: transparent !important;
-  border: none !important;
-  border-radius: 0 0 14px 14px !important;
-}
-
-/* 输入框底部提示文字 */
-main .gsc-comment-box-md-toolbar {
-  color: #8b7ba8 !important;
-  font-size: 0.82rem !important;
-}
-
-/* reactions 表情按钮 */
-main .gsc-reactions-button {
-  background: rgba(124, 92, 191, 0.08) !important;
-  border-radius: 8px !important;
-  padding: 4px 10px !important;
-  transition: all 0.2s !important;
-}
-main .gsc-reactions-button:hover {
-  background: rgba(124, 92, 191, 0.18) !important;
-  transform: translateY(-1px) !important;
-}
-
-/* 分页按钮 */
-main .pagination-loader-container {
-  opacity: 0.5;
-}
-
-/* 评论正文文字 */
+/* ===== 评论正文 ===== */
 main .gsc-comment-content,
 main .markdown-body {
   color: #2d1b4e !important;
-  font-size: 0.92rem !important;
-  line-height: 1.75 !important;
+  font-size: 0.93rem !important;
+  line-height: 1.8 !important;
+}
+main .gsc-comment-content p,
+main .markdown-body p {
+  margin: 0 0 10px 0 !important;
+}
+main .gsc-comment-content p:last-child,
+main .markdown-body p:last-child {
+  margin-bottom: 0 !important;
 }
 
-/* 滚动条美化 */
+/* ===== 链接 ===== */
+main a {
+  color: #7c5cbf !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease, border-color 0.2s ease !important;
+  border-bottom: 1px solid rgba(124, 92, 191, 0.25) !important;
+}
+main a:hover {
+  color: #5a4087 !important;
+  border-bottom-color: #5a4087 !important;
+}
+
+/* ===== 行内代码 ===== */
+main code {
+  background: rgba(124, 92, 191, 0.1) !important;
+  color: #5a4087 !important;
+  padding: 2px 8px !important;
+  border-radius: 6px !important;
+  font-size: 0.86em !important;
+  font-family: var(--font-mono) !important;
+  border: 1px solid rgba(124, 92, 191, 0.08) !important;
+}
+
+/* ===== 代码块 ===== */
+main pre {
+  background: rgba(246, 240, 255, 0.7) !important;
+  border: 1px solid rgba(124, 92, 191, 0.12) !important;
+  border-radius: 12px !important;
+  padding: 16px !important;
+  overflow-x: auto !important;
+  font-size: 0.85rem !important;
+  line-height: 1.6 !important;
+}
+main pre code {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  font-size: inherit !important;
+  color: #2d1b4e !important;
+}
+
+/* ===== 引用块 ===== */
+main blockquote {
+  border-left: 3px solid rgba(124, 92, 191, 0.45) !important;
+  padding-left: 16px !important;
+  margin: 12px 0 !important;
+  color: #5a4680 !important;
+  font-style: normal !important;
+  background: rgba(124, 92, 191, 0.05) !important;
+  border-radius: 0 8px 8px 0 !important;
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+}
+
+/* ===== reactions 表情按钮 ===== */
+main .gsc-reactions {
+  margin-top: 14px !important;
+}
+main .gsc-reactions-button {
+  background: rgba(124, 92, 191, 0.08) !important;
+  border-radius: 10px !important;
+  padding: 4px 12px !important;
+  transition: all 0.2s ease !important;
+  border: 1px solid rgba(124, 92, 191, 0.12) !important;
+  font-size: 0.85rem !important;
+  color: #5a4680 !important;
+}
+main .gsc-reactions-button:hover {
+  background: rgba(124, 92, 191, 0.15) !important;
+  transform: translateY(-1px) !important;
+  border-color: rgba(124, 92, 191, 0.25) !important;
+}
+
+/* ===== 分隔线 ===== */
+main hr {
+  border: none !important;
+  border-top: 1px solid rgba(124, 92, 191, 0.1) !important;
+  margin: 16px 0 !important;
+}
+
+/* ===== 回复框 ===== */
+main .gsc-reply-box {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+/* ===== 分页 ===== */
+main .pagination-loader-container {
+  opacity: 0.4;
+}
+
+/* ===== 滚动条美化 ===== */
 main ::-webkit-scrollbar {
   width: 6px;
+  height: 6px;
 }
 main ::-webkit-scrollbar-track {
   background: transparent;
 }
 main ::-webkit-scrollbar-thumb {
-  background: rgba(124, 92, 191, 0.25);
+  background: rgba(124, 92, 191, 0.22);
   border-radius: 3px;
 }
 main ::-webkit-scrollbar-thumb:hover {
   background: rgba(124, 92, 191, 0.4);
+}
+
+/* ===== 选中文字 ===== */
+main ::selection {
+  background: rgba(124, 92, 191, 0.25) !important;
+  color: #2d1b4e !important;
 }
