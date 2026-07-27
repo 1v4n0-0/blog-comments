@@ -191,23 +191,16 @@ main .gsc-comment-box-textarea::placeholder {
   color: #8b7ba8 !important;
 }
 
-/* ===== 输入框底部工具栏（Markdown is supported + 按钮组） ===== */
+/* ===== 输入框底部工具栏 ===== */
 main .gsc-comment-box-bottom {
   display: flex !important;
-  justify-content: space-between !important;
+  justify-content: flex-end !important;
   align-items: center !important;
   margin-top: 12px !important;
   padding: 0 !important;
 }
 main .gsc-comment-box-md-toolbar {
-  color: #8b7ba8 !important;
-  font-size: 0.82rem !important;
-  display: flex !important;
-  align-items: center !important;
-  gap: 4px !important;
-}
-main .gsc-comment-box-md-toolbar svg {
-  opacity: 0.7 !important;
+  display: none !important;
 }
 
 /* ===== 输入框按钮组 ===== */
@@ -466,4 +459,33 @@ main ::-webkit-scrollbar-thumb:hover {
 main ::selection {
   background: rgba(167, 139, 218, 0.35) !important;
   color: #fff !important;
+}
+
+/* ===== 未登录时输入框容器（确保与登录后视觉一致） ===== */
+main .gsc-comment-box .timeline-comment {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+main .gsc-comment-box .gsc-comment-box-main .form-control {
+  background: rgba(20, 14, 42, 0.5) !important;
+  backdrop-filter: blur(20px) saturate(1.5);
+  -webkit-backdrop-filter: blur(20px) saturate(1.5);
+  border: 1px solid rgba(167, 139, 218, 0.25) !important;
+  border-radius: 16px !important;
+  color: #e8dff5 !important;
+  padding: 14px 18px !important;
+  font-size: 0.93rem !important;
+  font-family: var(--font-body) !important;
+  line-height: 1.7 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 4px 20px rgba(0, 0, 0, 0.15) !important;
+  transition: all 0.3s ease !important;
+  resize: none !important;
+}
+main .gsc-comment-box .gsc-comment-box-main .form-control:focus {
+  border-color: rgba(167, 139, 218, 0.55) !important;
+  box-shadow: 0 0 0 4px rgba(167, 139, 218, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
+}
+main .gsc-comment-box .gsc-comment-box-main .form-control::placeholder {
+  color: #8b7ba8 !important;
 }
